@@ -1,0 +1,3960 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>SKYLINE HR SOLUTION Pvt. Ltd.</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <link rel="icon" href="image/logo.jpeg">
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/bootstrap.minn.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/slick.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/slick-theme.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/magnific-popup.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/custom.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/responsive.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/animate.min.css" />
+    <link rel="stylesheet" href="https://growthprocessinternational.com/frontend/css/jquery-ui.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== TOP HEADER ===== */
+        .top-header {
+            background: linear-gradient(135deg, #1a2a4a 0%, #0d1f3c 100%);
+            color: #cbd5e1;
+            font-size: 13px;
+            font-family: 'Inter', sans-serif;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .top-header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .top-header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .top-header-left a,
+        .top-header-left span {
+            color: #94a3b8;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s;
+            font-size: 12.5px;
+        }
+
+        .top-header-left a:hover {
+            color: #f59e0b;
+        }
+
+        .top-header-left .th-divider {
+            width: 1px;
+            height: 14px;
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .top-header-right {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .top-header-right .th-social a {
+            color: #94a3b8;
+            font-size: 13px;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.25s;
+            text-decoration: none;
+        }
+
+        .top-header-right .th-social a:hover {
+            background: #f59e0b;
+            border-color: #f59e0b;
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .top-header-right .th-working-hours {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #94a3b8;
+            font-size: 12.5px;
+            border-left: 1px solid rgba(255, 255, 255, 0.15);
+            padding-left: 14px;
+        }
+
+        .top-header-right .th-working-hours i {
+            color: #f59e0b;
+        }
+
+        /* ===== ENHANCED MAIN NAV ===== */
+        .nav.navbar {
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.10);
+            background: #fff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .nav.navbar .navbar-logo img {
+            transition: transform 0.3s;
+        }
+
+        .nav.navbar .navbar-logo:hover img {
+            transform: scale(1.03);
+        }
+
+        .nav.navbar .navbar-links>li>a,
+        .nav.navbar .navbar-links>li.navbar-dropdown>a {
+            font-weight: 500;
+            letter-spacing: 0.01em;
+            transition: color 0.2s;
+        }
+
+        .nav.navbar .navbar-links>li>a:hover {
+            color: #f59e0b;
+        }
+
+        /* ===== SIMPLE & CLEAN DROPDOWN OVERRIDES ===== */
+        .navbar-links .navbar-dropdown {
+            position: relative;
+        }
+
+        .navbar-links .dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 250px;
+            background: #ffffff !important;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            padding: 12px 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(15px);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            z-index: 1000;
+            border: none;
+            /* Removes any sharp border from custom.css */
+        }
+
+        .navbar-links .navbar-dropdown:hover .dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .navbar-links .dropdown a {
+            display: block;
+            padding: 10px 24px;
+            color: #1e293b !important;
+            /* Dark Slate 800 */
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.25s;
+            border-left: 0 solid #f59e0b;
+            text-align: left;
+            border-bottom: none !important;
+            /* Remove dividers for clearn appearance */
+        }
+
+        .navbar-links .dropdown a:hover {
+            background: #f8fafc;
+            color: #f59e0b !important;
+            padding-left: 28px;
+            border-left: 4px solid #f59e0b;
+        }
+
+        /* Ensure parent li has proper spacing for hover trigger */
+        .navbar-links>li.navbar-dropdown {
+            padding-bottom: 20px;
+            margin-bottom: -20px;
+        }
+
+        section.sliders {
+            margin-top: 0;
+            overflow: hidden;
+            height: clamp(400px, 52vw, 92vh);
+        }
+
+        nav.nav.navbar.sticky-bar .navbar-logo img {
+            height: 91px;
+            padding: unset;
+        }
+
+        .navbar-links li a {
+
+            color: unset;
+
+        }
+
+        a.navbar-logo img {
+            padding: 0px 6px;
+            width: unset;
+            height: 84px;
+            object-fit: contain;
+        }
+
+        a.navbar-logo {
+            margin-top: unset;
+            border-bottom-right-radius: unset;
+            border-bottom-left-radius: unset;
+        }
+
+        .testimonial_wrapp {
+            padding: 62px;
+            background-image: unset;
+
+        }
+
+        .testimonial_wrapp::before,
+        .testimonial_wrapp::after {
+            display: none;
+        }
+
+        footer strong {
+            color: #f59e0b;
+            font-weight: bold;
+            font-size: unset;
+
+            margin-left: 5px;
+        }
+
+        nav.nav.navbar.sticky-bar .dropdown a {
+            color: #121212 !important;
+            font-weight: 400 !important;
+        }
+
+        @media (max-width: 768px) {
+            .top-header-left .th-divider {
+                display: none;
+            }
+
+            .top-header-right .th-working-hours {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .top-header {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===== TOP HEADER BAR ===== -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-header-left">
+                <a href="tel:+97715927470">
+                    <i class="fas fa-phone-alt"></i>
+                    01-5927470, 4978013
+                </a>
+                <span class="th-divider"></span>
+                <a href="mailto:skylinehrsolutionpvtltd@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                    skylinehrsolutionpvtltd@gmail.com
+                </a>
+                <span class="th-divider"></span>
+                <span>
+                    <i class="fas fa-map-marker-alt" style="color:#f59e0b;"></i>
+                    Samakhusi, Kathmandu, Nepal
+                </span>
+            </div>
+            <div class="top-header-right">
+                <div class="th-social">
+                    <a href="#" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="th-working-hours">
+                    <i class="fas fa-clock"></i>
+                    <span>Sun – Fri &nbsp;|&nbsp; 10am – 5pm</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ===== END TOP HEADER BAR ===== -->
+
+    <div class="menu-btn d-lg-none d-block">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+    </div>
+    <nav class="nav navbar position-relative p-0">
+        <div class="container">
+            <a href="https://skylinehrsolution.com" class="navbar-logo text-center bg-white"><img src="image/logo.jpeg"
+                    class="img-fluid" alt="SKYLINE HR SOLUTION"></a>
+            <ul class="navbar-links">
+                <!-- <li class="active"><a href=""> Home</a></li> -->
+                <li>
+                <li class="navbar-dropdown">
+                    <a href="#">About
+                    </a>
+                    <div class="dropdown">
+                        <a href="https://skylinehrsolution.com/aboutUs">Introduction</a>
+                        <a href="https://skylinehrsolution.com/about-nepal">Nepal Information</a>
+                        <a href="https://skylinehrsolution.com/company-documents">Company Decuments</a>
+                        <a href="https://skylinehrsolution.com/teams">Meet the Team</a>
+                    </div>
+                </li>
+                <li class="navbar-dropdown">
+                    <a href="#">Messages
+                    </a>
+                    <div class="dropdown">
+                        <a href="https://skylinehrsolution.com/messages/message-from-chairman">Message From
+                            Chairman</a>
+                        <a href="https://skylinehrsolution.com/messages/from-ex-director">Message From
+                            Executive Director</a>
+                        <a href="https://skylinehrsolution.com/messages/from-m-d">Message From Managing
+                            Director</a>
+                    </div>
+                </li>
+                <li class="navbar-dropdown">
+                    <a href="category.html">HR Recruiting</a>
+                </li>
+                <li class="navbar-dropdown">
+                    <a href="https://skylinehrsolution.com/recruitment-procedures">Recruitment Procedures</a>
+                </li>
+                <li class="navbar-dropdown">
+                    <a href="https://skylinehrsolution.com/vacancies">Vacancy</a>
+                </li>
+                <li class="navbar-dropdown">
+                    <a href="https://skylinehrsolution.com/contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+    <div class="side-bar-large bg-white p-5">
+        <header>
+            <div class="close-btn-large">
+                <i class="fa fa-times"></i>
+            </div>
+        </header>
+        <div class="side_menu_block text-center">
+            <div class="logo_side pb-4 mt-4">
+                <img src="image/logo.jpeg" class="img-fluid" alt="">
+            </div>
+            <p>SKYLINE HR SOLUTION Pvt. Ltd. is a professional recruitment and foreign employment agency based in
+                Samakhusi, Kathmandu, Nepal. We connect Nepali workers with trusted international employers.</p>
+            <div class="side_menu_addresh d-flex align-items-center justify-content-center pt-5">
+                <div class="side_menu_img" style="font-size: 1.5rem; color: #f59e0b;">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <div class="side_menu-addresh ml-2"> <label>Samakhusi, Kathmandu, Nepal</label>
+                </div>
+            </div>
+            <div class="side_menu_addresh d-flex align-items-center justify-content-center pt-5">
+                <div class="side_menu_img" style="font-size: 1.5rem; color: #f59e0b;">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <div class="side_menu-addresh ml-2 text-center"> <label>01-5927470, 4978013</label>
+                    <span>skylinehrsolutionpvtltd@gmail.com</span>
+                </div>
+            </div>
+            <div class="side_menu_addresh d-flex align-items-center justify-content-center pt-5">
+                <div class="side_menu_img" style="font-size: 1.5rem; color: #f59e0b;">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="side_menu-addresh ml-2"> <label>Sunday - Friday,</label> <span>(10am - 05pm)</span>
+                </div>
+            </div>
+
+            <div class="icon_side_menu footer_social_icon mb-4 mt-5">
+                <ul class="d-flex justify-content-center">
+                    <a href="url" target="_blank">
+                        <li><span><i class="fa fa-facebook" aria-hidden="true"></i></span></li>
+                    </a>
+                    <a href="url" target="_blank">
+                        <li><span><i class="fa fa-twitter" aria-hidden="true"></i></span></li>
+                    </a>
+                    <a href="url" target="_blank">
+                        <li><span><i class="fa fa-youtube" aria-hidden="true"></i></span></li>
+                    </a>
+                    <a href="url" target="_blank">
+                        <li><span><i class="fa fa-instagram" aria-hidden="true"></i></span></li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- ===== PREMIUM HERO SLIDER ===== -->
+    <style>
+        /* Hero Slider Core */
+        .hero-slider {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            min-height: 600px;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.2s cubic-bezier(.4, 0, .2, 1);
+            z-index: 1;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            z-index: 2;
+        }
+
+        /* Background image */
+        .hero-slide-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            transition: transform 7s ease;
+        }
+
+        .hero-slide.active .hero-slide-bg {
+            transform: scale(1);
+        }
+
+        /* Gradient overlay */
+        .hero-slide-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(105deg,
+                    rgba(10, 20, 50, 0.78) 0%,
+                    rgba(10, 20, 50, 0.48) 55%,
+                    rgba(0, 0, 0, 0.15) 100%);
+        }
+
+        /* Bottom fade */
+        .hero-slide-overlay::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 220px;
+            background: linear-gradient(to top, rgba(5, 10, 25, 0.7) 0%, transparent 100%);
+        }
+
+        /* Slide content */
+        .hero-slide-content {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 7vw;
+            max-width: 820px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(245, 158, 11, 0.18);
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            color: #f59e0b;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 50px;
+            width: fit-content;
+            margin-bottom: 20px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.7s ease 0.3s;
+        }
+
+        .hero-slide.active .hero-badge {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-slide-content h1 {
+            font-size: clamp(2.4rem, 5.5vw, 3.5rem);
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.13;
+            letter-spacing: -0.01em;
+            margin: 0 0 18px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease 0.55s;
+        }
+
+        .hero-slide.active .hero-slide-content h1 {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-slide-content h1 span {
+            color: #f59e0b;
+        }
+
+        .hero-slide-content p {
+            font-size: clamp(1rem, 1.6vw, 1.15rem);
+            color: rgba(255, 255, 255, 0.82);
+            line-height: 1.7;
+            max-width: 560px;
+            margin: 0 0 34px;
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s ease 0.75s;
+        }
+
+        .hero-slide.active .hero-slide-content p {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s ease 0.95s;
+        }
+
+        .hero-slide.active .hero-cta-group {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #fff;
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35);
+        }
+
+        .hero-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(245, 158, 11, 0.5);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .hero-btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: transparent;
+            color: #fff;
+            font-weight: 600;
+            font-size: 15px;
+            padding: 13px 28px;
+            border-radius: 8px;
+            border: 2px solid rgba(255, 255, 255, 0.45);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .hero-btn-outline:hover {
+            border-color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* Search Bar */
+        .hero-search-bar {
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            width: 90%;
+            max-width: 760px;
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 14px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            padding: 8px 8px 8px 20px;
+            gap: 10px;
+        }
+
+        .hero-search-bar i {
+            color: #f59e0b;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .hero-search-bar input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            font-size: 15px;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            outline: none;
+            padding: 8px 0;
+        }
+
+        .hero-search-bar input::placeholder {
+            color: #94a3b8;
+        }
+
+        .hero-search-btn {
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 26px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            white-space: nowrap;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-search-btn:hover {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+
+        /* Slide controls */
+        .hero-controls {
+            position: absolute;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hero-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.38);
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .hero-dot.active {
+            background: #f59e0b;
+            border-color: #f59e0b;
+            transform: scale(1.35);
+        }
+
+        /* Prev / Next arrows */
+        .hero-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(6px);
+            border: 1.5px solid rgba(255, 255, 255, 0.28);
+            color: #fff;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .hero-arrow:hover {
+            background: #f59e0b;
+            border-color: #f59e0b;
+        }
+
+        .hero-arrow-prev {
+            left: 28px;
+        }
+
+        .hero-arrow-next {
+            right: 90px;
+        }
+
+        /* Progress bar */
+        .hero-progress {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            z-index: 15;
+            width: 0%;
+            transition: width 0s;
+        }
+
+        .hero-progress.animating {
+            width: 100%;
+            transition: width 5s linear;
+        }
+
+        /* Scroll down indicator */
+        .hero-scroll-down {
+            position: absolute;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        .hero-scroll-down .scroll-mouse {
+            width: 22px;
+            height: 36px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 12px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding-top: 5px;
+        }
+
+        .hero-scroll-down .scroll-mouse span {
+            width: 3px;
+            height: 8px;
+            background: #f59e0b;
+            border-radius: 3px;
+            animation: scrollBounce 1.6s infinite;
+        }
+
+        @keyframes scrollBounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(8px);
+                opacity: 0.4;
+            }
+        }
+
+        /* Slide counter */
+        .hero-counter {
+            position: absolute;
+            left: 7vw;
+            bottom: 100px;
+            z-index: 10;
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+
+        .hero-counter span {
+            color: #f59e0b;
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .hero-slider {
+                height: 100svh;
+                min-height: 520px;
+            }
+
+            .hero-slide-content {
+                padding: 0 5vw;
+                max-width: 100%;
+            }
+
+            .hero-arrow {
+                display: none;
+            }
+
+            .hero-controls {
+                right: 16px;
+            }
+
+            .hero-search-bar {
+                bottom: 60px;
+                padding: 6px 6px 6px 14px;
+            }
+
+            .hero-search-bar input {
+                font-size: 13px;
+            }
+
+            .hero-counter {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-slide-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-search-bar {
+                flex-direction: column;
+                border-radius: 12px;
+                padding: 14px;
+            }
+
+            .hero-search-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+
+    <section class="hero-slider" id="heroSlider">
+
+        <!-- SLIDE 1 -->
+        <div class="hero-slide active" data-index="0">
+            <div class="hero-slide-bg" style="background-image: url('image/slider_1.png');">
+            </div>
+            <div class="hero-slide-overlay"></div>
+            <div class="hero-slide-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i> Safe & Secure Foreign Employment
+                </div>
+                <h1>Your Trusted Gateway to <span>Safe & Secure</span><br>Foreign Employment</h1>
+                <p>Connecting Nepali talent with verified job opportunities in Gulf countries and Europe — with full
+                    safety, transparency, and professional support.</p>
+                <div class="hero-cta-group">
+                    <a href="https://skylinehrsolution.com/contact" class="hero-btn-primary">
+                        <i class="fas fa-phone-alt"></i> Contact Us Today
+                    </a>
+                    <a href="https://skylinehrsolution.com/aboutUs" class="hero-btn-outline">
+                        <i class="fas fa-info-circle"></i> About Us
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="hero-slide" data-index="1">
+            <div class="hero-slide-bg" style="background-image: url('image/slider_2.jpg');">
+            </div>
+            <div class="hero-slide-overlay"></div>
+            <div class="hero-slide-content">
+                <div class="hero-badge">
+                    <i class="fas fa-globe-asia"></i> Trusted Since 2004
+                </div>
+                <h1>Your <span>Dream Job</span><br>Across the Globe Awaits</h1>
+                <p>With Government License No. 518/061/062, we ensure ethical, transparent recruitment. Quality
+                    placements in UAE, Qatar, Malaysia, Oman, Saudi Arabia &amp; Japan.</p>
+                <div class="hero-cta-group">
+                    <a href="" class="hero-btn-primary">
+                        <i class="fas fa-file-alt"></i> How to Apply
+                    </a>
+                    <a href="" class="hero-btn-outline">
+                        <i class="fas fa-phone-alt"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="hero-slide" data-index="2">
+            <div class="hero-slide-bg" style="background-image: url('image/slider_2.jpg');">
+            </div>
+            <div class="hero-slide-overlay"></div>
+            <div class="hero-slide-content">
+                <div class="hero-badge">
+                    <i class="fas fa-users"></i> 20+ Years of Excellence
+                </div>
+                <h1>Build Your <span>Career</span><br>with Confidence</h1>
+                <p>From hospitality to oil &amp; gas, manufacturing to security — we match the right talent with the
+                    right opportunity, ensuring a fulfilling future for every worker.</p>
+                <div class="hero-cta-group">
+                    <a href="" class="hero-btn-primary">
+                        <i class="fas fa-rocket"></i> Get Started
+                    </a>
+                    <a href="" class="hero-btn-outline">
+                        <i class="fas fa-user-friends"></i> Meet Our Team
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arrows -->
+        <button class="hero-arrow hero-arrow-prev" id="heroPrev" aria-label="Previous Slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="hero-arrow hero-arrow-next" id="heroNext" aria-label="Next Slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Dot nav -->
+        <div class="hero-controls">
+            <span class="hero-dot active" data-slide="0"></span>
+            <span class="hero-dot" data-slide="1"></span>
+            <span class="hero-dot" data-slide="2"></span>
+        </div>
+
+        <!-- Slide counter -->
+        <div class="hero-counter">
+            <span id="heroCurrentNum">01</span> / 03
+        </div>
+
+
+
+        <!-- Scroll indicator -->
+        <div class="hero-scroll-down" onclick="document.querySelector('.job_list').scrollIntoView({behavior:'smooth'})">
+            <div class="scroll-mouse"><span></span></div>
+            Scroll
+        </div>
+
+        <!-- Progress bar -->
+        <div class="hero-progress" id="heroProgress"></div>
+    </section>
+
+    <script>
+        (function () {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.hero-dot');
+            const counter = document.getElementById('heroCurrentNum');
+            const progress = document.getElementById('heroProgress');
+            let current = 0, timer = null;
+            const total = slides.length;
+
+            function goTo(n) {
+                slides[current].classList.remove('active');
+                dots[current].classList.remove('active');
+                current = (n + total) % total;
+                slides[current].classList.add('active');
+                dots[current].classList.add('active');
+                counter.textContent = String(current + 1).padStart(2, '0');
+                // reset progress
+                progress.classList.remove('animating');
+                progress.style.transition = 'none';
+                progress.style.width = '0%';
+                requestAnimationFrame(() => requestAnimationFrame(() => {
+                    progress.style.transition = '';
+                    progress.classList.add('animating');
+                }));
+            }
+
+            function startAuto() {
+                clearInterval(timer);
+                timer = setInterval(() => goTo(current + 1), 5500);
+            }
+
+            document.getElementById('heroPrev').addEventListener('click', () => { goTo(current - 1); startAuto(); });
+            document.getElementById('heroNext').addEventListener('click', () => { goTo(current + 1); startAuto(); });
+            dots.forEach(d => d.addEventListener('click', () => { goTo(+d.dataset.slide); startAuto(); }));
+
+            // Keyboard
+            document.addEventListener('keydown', e => {
+                if (e.key === 'ArrowLeft') { goTo(current - 1); startAuto(); }
+                if (e.key === 'ArrowRight') { goTo(current + 1); startAuto(); }
+            });
+
+            // Touch / swipe
+            let touchX = 0;
+            document.getElementById('heroSlider').addEventListener('touchstart', e => touchX = e.touches[0].clientX, { passive: true });
+            document.getElementById('heroSlider').addEventListener('touchend', e => {
+                const diff = touchX - e.changedTouches[0].clientX;
+                if (Math.abs(diff) > 50) { goTo(current + (diff > 0 ? 1 : -1)); startAuto(); }
+            }, { passive: true });
+
+            goTo(0);
+            startAuto();
+        })();
+    </script>
+    <!-- ===== END PREMIUM HERO SLIDER ===== -->
+
+    <!-- ===== MODERN JOB LIST SECTION ===== -->
+    <style>
+        /* ===== VACANCY SECTION ===== */
+        .vacancy-section {
+            background: #f8fafc;
+            padding: 80px 0 60px;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .vacancy-section::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Section heading */
+        .vac-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .vac-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(245, 158, 11, 0.1);
+            color: #d97706;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 5px 16px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+        }
+
+        .vac-title {
+            font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+            font-weight: 600;
+            color: #0f172a;
+            margin: 0 0 12px;
+            line-height: 1.18;
+        }
+
+        .vac-title span {
+            color: #f59e0b;
+        }
+
+        .vac-subtitle {
+            color: #64748b;
+            font-size: 15px;
+            max-width: 520px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Ticker strip */
+        .vacancy-ticker {
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            color: #fff;
+            padding: 12px 0;
+            overflow: hidden;
+            margin-bottom: 50px;
+        }
+
+        .ticker-inner {
+            display: flex;
+            gap: 0;
+            white-space: nowrap;
+            animation: tickerScroll 28s linear infinite;
+        }
+
+        .ticker-inner:hover {
+            animation-play-state: paused;
+        }
+
+        .ticker-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0 40px;
+            font-size: 13px;
+            font-weight: 500;
+            border-right: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .ticker-item i {
+            color: #f59e0b;
+        }
+
+        .ticker-dot {
+            width: 6px;
+            height: 6px;
+            background: #f59e0b;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        @keyframes tickerScroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Filter Tabs */
+        .vac-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 36px;
+        }
+
+        .vac-filter-btn {
+            padding: 8px 20px;
+            border-radius: 50px;
+            border: 1.5px solid #e2e8f0;
+            background: #fff;
+            color: #475569;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .vac-filter-btn:hover,
+        .vac-filter-btn.active {
+            background: #1a2a4a;
+            border-color: #1a2a4a;
+            color: #fff;
+        }
+
+        /* Cards grid */
+        .vac-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 22px;
+        }
+
+        /* Job Card */
+        .vac-card {
+            background: #fff;
+            border-radius: 16px;
+            border: 1px solid #e8edf5;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            transition: all 0.3s cubic-bezier(.4, 0, .2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .vac-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+        }
+
+        .vac-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+            border-color: transparent;
+        }
+
+        .vac-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        /* Card top row */
+        .vac-card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .vac-company-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #1a2a4a 0%, #2d4a7a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #f59e0b;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .vac-badge {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 50px;
+            letter-spacing: 0.05em;
+        }
+
+        .vac-badge.urgent {
+            background: #fef2f2;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+        }
+
+        .vac-badge.new {
+            background: #f0fdf4;
+            color: #16a34a;
+            border: 1px solid #bbf7d0;
+        }
+
+        .vac-badge.hot {
+            background: #fff7ed;
+            color: #ea580c;
+            border: 1px solid #fed7aa;
+        }
+
+        /* Card info */
+        .vac-card-body h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0 0 4px;
+            line-height: 1.35;
+        }
+
+        .vac-card-body .vac-company {
+            font-size: 13px;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        /* Meta pills */
+        .vac-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .vac-meta-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #f1f5f9;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 5px 12px;
+            border-radius: 50px;
+        }
+
+        .vac-meta-pill i {
+            color: #f59e0b;
+            font-size: 11px;
+        }
+
+        /* Card footer */
+        .vac-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 14px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .vac-seats {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .vac-seats strong {
+            color: #0f172a;
+            font-size: 15px;
+        }
+
+        .vac-apply-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: linear-gradient(135deg, #1a2a4a, #2d4a7a);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 9px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .vac-apply-btn:hover {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #fff;
+            text-decoration: none;
+            transform: translateX(2px);
+        }
+
+        /* Deadline bar */
+        .vac-deadline {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .vac-deadline i {
+            color: #f59e0b;
+        }
+
+        /* Stats strip */
+        .vac-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-top: 50px;
+        }
+
+        .vac-stat-item {
+            background: #fff;
+            padding: 28px 20px;
+            text-align: center;
+        }
+
+        .vac-stat-item .num {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #1a2a4a;
+            line-height: 1;
+        }
+
+        .vac-stat-item .num span {
+            color: #f59e0b;
+        }
+
+        .vac-stat-item p {
+            font-size: 13px;
+            color: #64748b;
+            margin: 6px 0 0;
+            font-weight: 500;
+        }
+
+        /* View all CTA */
+        .vac-cta {
+            text-align: center;
+            margin-top: 44px;
+        }
+
+        .vac-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            padding: 16px 38px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 8px 24px rgba(26, 42, 74, 0.25);
+        }
+
+        .vac-cta-btn:hover {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(245, 158, 11, 0.35);
+        }
+
+        @media (max-width: 768px) {
+            .vacancy-section {
+                padding: 60px 0 40px;
+            }
+
+            .vac-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .vac-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .vac-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+
+    <!-- Vacancy Ticker -->
+    <div class="vacancy-ticker">
+        <div class="ticker-inner" id="jobTicker">
+            <span class="ticker-item"><i class="fas fa-fire"></i> 100 Seats — PERKASA GUARDFORCE SDN.BHD. <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-hard-hat"></i> MEN-86, WOMEN-30 — SOBHA CONSTRUCTION L.L.C <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-plane-departure"></i> UAE • Qatar • Oman • Malaysia • Japan <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-briefcase"></i> New vacancies posted weekly — Apply Now! <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-fire"></i> 100 Seats — PERKASA GUARDFORCE SDN.BHD. <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-hard-hat"></i> MEN-86, WOMEN-30 — SOBHA CONSTRUCTION L.L.C <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-plane-departure"></i> UAE • Qatar • Oman • Malaysia • Japan <span
+                    class="ticker-dot"></span></span>
+            <span class="ticker-item"><i class="fas fa-briefcase"></i> New vacancies posted weekly — Apply Now! <span
+                    class="ticker-dot"></span></span>
+        </div>
+    </div>
+
+    <section class="vacancy-section job_list">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="vac-header">
+                <div class="vac-label">
+                    <i class="fas fa-bolt"></i> Live Opportunities
+                </div>
+                <h2 class="vac-title">Latest <span>Job Vacancies</span></h2>
+                <p class="vac-subtitle">Discover safe and verified job opportunities in Gulf countries and Europe. We
+                    ensure a legal and secure recruitment process for every candidate.</p>
+            </div>
+
+            <!-- Filter tabs -->
+            <div class="vac-filters">
+                <button class="vac-filter-btn active">All Jobs</button>
+                <button class="vac-filter-btn">Security</button>
+                <button class="vac-filter-btn">Construction</button>
+                <button class="vac-filter-btn">Hospitality</button>
+                <button class="vac-filter-btn">Manufacturing</button>
+                <button class="vac-filter-btn">Oil & Gas</button>
+            </div>
+
+            <!-- Job Cards -->
+            <div class="vac-grid">
+
+                <!-- Card 1 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-shield-alt"></i></div>
+                        <span class="vac-badge hot">🔥 Hot</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Security Guard</h3>
+                        <div class="vac-company">Perkasa Guardforce Sdn. Bhd.</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> Malaysia</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Security</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Full Time</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2026-03-30
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>100</strong> open seats
+                        </div>
+                        <a href="" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-hard-hat"></i></div>
+                        <span class="vac-badge urgent">⚡ Urgent</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Construction Worker</h3>
+                        <div class="vac-company">Sobha Construction L.L.C</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> UAE</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Construction</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Full Time</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2025-04-28
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>Men-86, Women-30</strong>
+                        </div>
+                        <a href="/vacancies/sobha-construction-l-l-c" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-utensils"></i></div>
+                        <span class="vac-badge new">✅ New</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Hotel Staff / Housekeeping</h3>
+                        <div class="vac-company">Premium Hospitality Group</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> Qatar</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Hospitality</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Full Time</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2026-05-15
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>45</strong> open seats
+                        </div>
+                        <a href="" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-oil-can"></i></div>
+                        <span class="vac-badge hot">🔥 Hot</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Oil Rig Technician</h3>
+                        <div class="vac-company">Gulf Energy Solutions</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> Saudi Arabia</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Oil & Gas</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Contract</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2026-06-01
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>20</strong> open seats
+                        </div>
+                        <a href="" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-industry"></i></div>
+                        <span class="vac-badge new">✅ New</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Factory Operator</h3>
+                        <div class="vac-company">Japan Manufacturing Ltd.</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> Japan</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Manufacturing</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Full Time</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2026-07-10
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>60</strong> open seats
+                        </div>
+                        <a href="" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="vac-card">
+                    <div class="vac-card-top">
+                        <div class="vac-company-icon"><i class="fas fa-broom"></i></div>
+                        <span class="vac-badge urgent">⚡ Urgent</span>
+                    </div>
+                    <div class="vac-card-body">
+                        <h3>Domestic Helper / Cleaner</h3>
+                        <div class="vac-company">Oman Family Care Services</div>
+                    </div>
+                    <div class="vac-meta">
+                        <span class="vac-meta-pill"><i class="fas fa-map-marker-alt"></i> Oman</span>
+                        <span class="vac-meta-pill"><i class="fas fa-briefcase"></i> Domestic</span>
+                        <span class="vac-meta-pill"><i class="fas fa-clock"></i> Full Time</span>
+                    </div>
+                    <div class="vac-deadline">
+                        <i class="fas fa-calendar-alt"></i> Deadline: 2026-04-20
+                    </div>
+                    <div class="vac-card-footer">
+                        <div class="vac-seats">
+                            <strong>35</strong> open seats
+                        </div>
+                        <a href="" class="vac-apply-btn">
+                            Apply Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <!-- /Job Cards -->
+
+            <!-- Stats Strip -->
+            <div class="vac-stats">
+                <div class="vac-stat-item">
+                    <div class="num">20<span>+</span></div>
+                    <p>Years Experience</p>
+                </div>
+                <div class="vac-stat-item">
+                    <div class="num">5000<span>+</span></div>
+                    <p>Workers Placed</p>
+                </div>
+                <div class="vac-stat-item">
+                    <div class="num">6<span>+</span></div>
+                    <p>Countries</p>
+                </div>
+                <div class="vac-stat-item">
+                    <div class="num">100<span>%</span></div>
+                    <p>Licensed & Trusted</p>
+                </div>
+            </div>
+
+            <!-- View All CTA -->
+            <div class="vac-cta">
+                <a href="https://skylinehrsolution.com/vacancies" class="vac-cta-btn">
+                    <i class="fas fa-th-list"></i> View All Vacancies
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        // Filter tabs
+        document.querySelectorAll('.vac-filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.vac-filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+    <!-- ===== END MODERN JOB LIST SECTION ===== -->
+
+    <!-- ===== CLEAN ABOUT / CHAIRMAN MESSAGE SECTION ===== -->
+    <style>
+        .about-clean {
+            padding: 90px 0;
+            background: #ffffff;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Soft background circle decorations */
+        .about-clean::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(26, 42, 74, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .about-clean::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            right: -80px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* === LEFT — Image Card === */
+        .about-img-wrap {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .about-img-card {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 440px;
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.13);
+        }
+
+        .about-img-card img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Amber corner accent */
+        .about-img-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+        }
+
+        /* Floating experience badge */
+        .about-exp-badge {
+            position: absolute;
+            bottom: -18px;
+            right: -18px;
+            background: linear-gradient(135deg, #1a2a4a, #2d4a7a);
+            color: #fff;
+            border-radius: 18px;
+            padding: 18px 24px;
+            text-align: center;
+            box-shadow: 0 12px 32px rgba(26, 42, 74, 0.28);
+            min-width: 130px;
+        }
+
+        .about-exp-badge .exp-num {
+            font-size: 2.4rem;
+            font-weight: 800;
+            line-height: 1;
+            color: #f59e0b;
+        }
+
+        .about-exp-badge .exp-text {
+            font-size: 12px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 4px;
+            line-height: 1.3;
+        }
+
+        /* Floating license pill */
+        .about-license-pill {
+            position: absolute;
+            top: 28px;
+            left: -20px;
+            background: #fff;
+            border-radius: 50px;
+            padding: 8px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            font-size: 12px;
+            font-weight: 600;
+            color: #0f172a;
+            white-space: nowrap;
+        }
+
+        .about-license-pill .pill-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #16a34a;
+            flex-shrink: 0;
+        }
+
+        /* === RIGHT — Content === */
+        .about-content {
+            padding-left: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .about-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(245, 158, 11, 0.1);
+            color: #d97706;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 5px 16px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+            width: fit-content;
+        }
+
+        .about-title {
+            font-size: clamp(1.7rem, 3vw, 2.4rem);
+            font-weight: 600;
+            color: #0f172a;
+            line-height: 1.2;
+            margin: 0 0 20px;
+        }
+
+        .about-title span {
+            color: #f59e0b;
+        }
+
+        /* Quote block */
+        .about-quote {
+            border-left: 3px solid #f59e0b;
+            padding: 14px 20px;
+            background: #fffbeb;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 22px;
+        }
+
+        .about-quote p {
+            font-size: 15px;
+            font-style: italic;
+            color: #475569;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .about-body {
+            font-size: 15px;
+            color: #64748b;
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+
+        /* Key highlights row */
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .about-highlight-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .about-highlight-item .ahi-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #f59e0b;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .about-highlight-item .ahi-text {
+            font-size: 13px;
+            color: #334155;
+            font-weight: 600;
+            padding-top: 2px;
+            line-height: 1.4;
+        }
+
+        /* Signature & CTA row */
+        .about-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .about-signature .sig-name {
+            font-size: 16px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .about-signature .sig-role {
+            font-size: 12.5px;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        .about-read-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 26px;
+            border-radius: 9px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 6px 20px rgba(26, 42, 74, 0.22);
+        }
+
+        .about-read-btn:hover {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(245, 158, 11, 0.35);
+        }
+
+        @media (max-width: 992px) {
+            .about-content {
+                padding-left: 0;
+                margin-top: 60px;
+            }
+
+            .about-exp-badge {
+                right: 10px;
+                bottom: -14px;
+            }
+
+            .about-license-pill {
+                left: 10px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .about-clean {
+                padding: 60px 0;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .about-footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+
+    <section class="about about-clean">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT: Image -->
+                <div class="col-lg-5 col-12">
+                    <div class="about-img-wrap">
+                        <div class="about-img-card">
+                            <img src="image/chairman.jpg" alt="Chairman - SKYLINE HR SOLUTION">
+                        </div>
+
+                        <!-- Floating experience badge -->
+                        <div class="about-exp-badge">
+                            <div class="exp-num">20<span style="font-size:1.4rem;">+</span></div>
+                            <div class="exp-text">Years of<br>Excellence</div>
+                        </div>
+
+                        <!-- Floating government license pill -->
+                        <div class="about-license-pill">
+                            <span class="pill-dot"></span>
+                            Govt. Licensed Agency
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Content -->
+                <div class="col-lg-7 col-12">
+                    <div class="about-content">
+
+                        <span class="about-label">
+                            <i class="fas fa-comment-dots"></i> Message from the Chairman
+                        </span>
+
+                        <h2 class="about-title">A Word from Our <span>Chairman</span></h2>
+
+                        <div class="about-quote">
+                            <p>"At SKYLINE HR SOLUTION Pvt. Ltd., we help Nepali job seekers find reliable and
+                                well-paying jobs abroad. We guide you through every step from job selection to your
+                                departure ensuring safety, legality, and peace of mind."</p>
+                        </div>
+
+                        <p class="about-body">
+                            SKYLINE HR SOLUTION Pvt. Ltd. is a professional recruitment and foreign employment agency
+                            based in Samakhusi, Kathmandu, Nepal. We connect Nepali workers with trusted international
+                            employers, guided by a mission to provide safe, legal, and rewarding foreign employment
+                            opportunities with full transparency.
+                        </p>
+
+                        <!-- Key highlights -->
+                        <div class="about-highlights">
+                            <div class="about-highlight-item">
+                                <div class="ahi-icon"><i class="fas fa-check-circle"></i></div>
+                                <div class="ahi-text">Trusted Foreign Employment Agency</div>
+                            </div>
+                            <div class="about-highlight-item">
+                                <div class="ahi-icon"><i class="fas fa-globe-europe"></i></div>
+                                <div class="ahi-text">Verified Jobs in Gulf & Europe</div>
+                            </div>
+                            <div class="about-highlight-item">
+                                <div class="ahi-icon"><i class="fas fa-file-contract"></i></div>
+                                <div class="ahi-text">Complete Visa & Document Support</div>
+                            </div>
+                            <div class="about-highlight-item">
+                                <div class="ahi-icon"><i class="fas fa-user-shield"></i></div>
+                                <div class="ahi-text">Ethical & Transparent Recruitment</div>
+                            </div>
+                        </div>
+
+                        <!-- Signature & CTA -->
+                        <div class="about-footer">
+                            <div class="about-signature">
+                                <div class="sig-name">Resham Bahadur Gurung</div>
+                                <div class="sig-role">Chairman, SKYLINE HR SOLUTION Pvt. Ltd.</div>
+                            </div>
+                            <a href="https://skylinehrsolution.com/messages/message-from-chairman"
+                                class="about-read-btn">
+                                Read Full Message <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== END ABOUT SECTION ===== -->
+
+    <!-- ===== MODERN DESTINATION SECTION ===== -->
+    <style>
+        .dest-section {
+            padding: 90px 0 80px;
+            background: #0f172a;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle background pattern */
+        .dest-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 28px 28px;
+            pointer-events: none;
+        }
+
+        /* Glow orbs */
+        .dest-section::after {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.07) 0%, transparent 65%);
+            pointer-events: none;
+        }
+
+        /* Section Header */
+        .dest-header {
+            text-align: center;
+            margin-bottom: 52px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .dest-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(245, 158, 11, 0.12);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            color: #f59e0b;
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            padding: 6px 18px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+        }
+
+        .dest-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+            color: #fff;
+            line-height: 1.15;
+            margin: 0 0 14px;
+        }
+
+        .dest-title span {
+            color: #f59e0b;
+        }
+
+        .dest-subtitle {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.55);
+            max-width: 500px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ── GRID ── */
+        .dest-grid {
+            display: grid;
+            grid-template-columns: 1.7fr 1fr 1fr;
+            grid-template-rows: 300px 300px;
+            gap: 14px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Card base */
+        .dest-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            display: block;
+            text-decoration: none;
+        }
+
+        /* UAE spans 2 rows */
+        .dest-card.dest-feature {
+            grid-row: 1 / 3;
+        }
+
+        /* Background image */
+        .dest-card-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.65s cubic-bezier(.4, 0, .2, 1);
+        }
+
+        .dest-card:hover .dest-card-bg {
+            transform: scale(1.07);
+        }
+
+        /* Base dark overlay */
+        .dest-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(5, 10, 25, 0.1) 0%,
+                    rgba(5, 10, 25, 0.45) 50%,
+                    rgba(5, 10, 25, 0.88) 100%);
+            transition: background 0.4s;
+        }
+
+        .dest-card:hover .dest-card-overlay {
+            background: linear-gradient(180deg,
+                    rgba(5, 10, 25, 0.2) 0%,
+                    rgba(5, 10, 25, 0.55) 45%,
+                    rgba(5, 10, 25, 0.92) 100%);
+        }
+
+        /* Content */
+        .dest-card-content {
+            position: absolute;
+            inset: 0;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            z-index: 3;
+        }
+
+        /* Top badges row */
+        .dest-top-row {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            right: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 4;
+        }
+
+        .dest-flag {
+            font-size: 26px;
+            line-height: 1;
+            filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+        }
+
+        .dest-jobs-badge {
+            background: rgba(245, 158, 11, 0.9);
+            backdrop-filter: blur(4px);
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 50px;
+            letter-spacing: 0.04em;
+        }
+
+        /* Country name */
+        .dest-country {
+            font-size: clamp(1.1rem, 2vw, 1.45rem);
+            font-weight: 600;
+            color: #fff;
+            margin: 0 0 6px;
+            line-height: 1.2;
+        }
+
+        /* Description — hidden, reveals on hover */
+        .dest-desc {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.75);
+            line-height: 1.6;
+            margin: 0 0 14px;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.4s ease;
+        }
+
+        .dest-card:hover .dest-desc {
+            max-height: 80px;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Explore link */
+        .dest-explore {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #f59e0b;
+            transition: gap 0.3s;
+        }
+
+        .dest-card:hover .dest-explore {
+            gap: 12px;
+        }
+
+        .dest-explore .explore-arrow {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 1.5px solid #f59e0b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            transition: all 0.3s;
+        }
+
+        .dest-card:hover .explore-arrow {
+            background: #f59e0b;
+            color: #fff;
+        }
+
+        /* Map pin accent for feature card */
+        .dest-card.dest-feature .dest-country {
+            font-size: clamp(1.4rem, 2.5vw, 2rem);
+        }
+
+        /* Bottom CTA */
+        .dest-cta {
+            text-align: center;
+            margin-top: 44px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .dest-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 14px 34px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: all 0.3s;
+            backdrop-filter: blur(6px);
+        }
+
+        .section_left h6 span::before {
+            top: 50%;
+            transform: translateY(-50%);
+            width: 46px;
+            height: 3px;
+            left: -56px;
+            background-color: #f59e0b;
+        }
+
+        h6 {
+            color: #f59e0b;
+        }
+
+        .section_title h1 span {
+            color: #f59e0b;
+        }
+
+        .dest-cta-btn:hover {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            border-color: transparent;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(245, 158, 11, 0.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .dest-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto;
+            }
+
+            .dest-card.dest-feature {
+                grid-row: auto;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .dest-section {
+                padding: 60px 0 50px;
+            }
+
+            .dest-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                gap: 12px;
+            }
+
+            .dest-card {
+                height: 240px;
+            }
+
+            .dest-card.dest-feature {
+                height: 260px;
+            }
+        }
+    </style>
+
+    <section class="destination dest-section">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="dest-header">
+                <div class="dest-label">
+                    <i class="fas fa-plane-departure"></i> Where We Send Workers
+                </div>
+                <h2 class="dest-title">Explore Our <span>Destinations</span></h2>
+                <p class="dest-subtitle">We place skilled Nepali professionals in top companies across 6+ countries.
+                    Find your opportunity abroad.</p>
+            </div>
+
+            <!-- Destination Grid -->
+            <div class="dest-grid">
+
+                <!-- UAE — Feature (tall) -->
+                <a href="#" class="dest-card dest-feature">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745840586.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇦🇪</span>
+                        <span class="dest-jobs-badge">🔥 Most Popular</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">United Arab Emirates</h3>
+                        <p class="dest-desc">Home to Dubai's Burj Khalifa and Abu Dhabi's modern skyline. A global hub
+                            for hospitality, construction, and oil & gas careers.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Oman -->
+                <a href="#" class="dest-card">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745840892.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇴🇲</span>
+                        <span class="dest-jobs-badge">Active</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">Oman</h3>
+                        <p class="dest-desc">A nation of deserts, oases and stunning coastlines. Growing demand in oil,
+                            construction and services sectors.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Japan -->
+                <a href="#" class="dest-card">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745841062.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇯🇵</span>
+                        <span class="dest-jobs-badge">✅ New Route</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">Japan</h3>
+                        <p class="dest-desc">High demand for manufacturing workers. World-class employer standards with
+                            competitive salaries.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Saudi Arabia -->
+                <a href="#" class="dest-card">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745841126.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇸🇦</span>
+                        <span class="dest-jobs-badge">Active</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">Saudi Arabia</h3>
+                        <p class="dest-desc">A vast desert kingdom with massive infrastructure investment, offering
+                            roles in security, oil & construction.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Malaysia -->
+                <a href="#" class="dest-card">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745841172.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇲🇾</span>
+                        <span class="dest-jobs-badge">Active</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">Malaysia</h3>
+                        <p class="dest-desc">Southeast Asia's manufacturing and hospitality hub. Excellent environment
+                            for skilled Nepali workers.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Qatar — Feature (wide bottom) -->
+                <a href="#" class="dest-card" style="grid-column: 2 / 4;">
+                    <div class="dest-card-bg"
+                        style="background-image: url('https://growthprocessinternational.com/uploads/destinations/destination_1745841189.jpg');">
+                    </div>
+                    <div class="dest-card-overlay"></div>
+                    <div class="dest-top-row">
+                        <span class="dest-flag">🇶🇦</span>
+                        <span class="dest-jobs-badge">⚡ High Demand</span>
+                    </div>
+                    <div class="dest-card-content">
+                        <h3 class="dest-country">Qatar</h3>
+                        <p class="dest-desc">A fast-growing Gulf nation with huge demand in hospitality, construction,
+                            and service industries following major infrastructure investments.</p>
+                        <div class="dest-explore">
+                            Explore Jobs
+                            <span class="explore-arrow"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+            <!-- /Grid -->
+
+            <!-- Bottom CTA -->
+            <div class="dest-cta">
+                <a href="" class="dest-cta-btn">
+                    <i class="fas fa-globe"></i> View All Destinations & Jobs
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+    <!-- ===== END DESTINATION SECTION ===== -->
+
+
+    <section class="services bg_img bg_gray">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-7 col-12">
+                    <div class="section_title d-flex justify-content-center h-100 flex-column">
+                        <div class="section_left">
+                            <h6><span>Services</span></h6>
+                        </div>
+
+                        <div class="py-md-3 py-2">
+                            <h1>We provide the <span>best services.</span></h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-md-6 col-12 mb-4">
+                            <div class="services_block">
+                                <div class="services_icon"
+                                    style="font-size: 2.5rem; color: #f59e0b; margin-bottom: 15px;">
+                                    <i class="fas fa-globe-asia"></i>
+                                </div>
+                                <div class="services_text">
+                                    <div class="py-2">
+                                        <h4>Foreign Employment Placement</h4>
+                                    </div>
+                                    <p>We provide verified job opportunities in Gulf countries and Europe. From
+                                        application to placement, we ensure a smooth and secure process.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 mb-4">
+                            <div class="services_block">
+                                <div class="services_icon"
+                                    style="font-size: 2.5rem; color: #f59e0b; margin-bottom: 15px;">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <div class="services_text">
+                                    <div class="py-2">
+                                        <h4>Employer Recruitment Solutions</h4>
+                                    </div>
+                                    <p>We help international companies recruit skilled and reliable manpower from Nepal.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 mb-4">
+                            <div class="services_block">
+                                <div class="services_icon"
+                                    style="font-size: 2.5rem; color: #f59e0b; margin-bottom: 15px;">
+                                    <i class="fas fa-file-signature"></i>
+                                </div>
+                                <div class="services_text">
+                                    <div class="py-2">
+                                        <h4>Visa & Documentation Support</h4>
+                                    </div>
+                                    <p>We assist in preparing and processing all required documents including visas and
+                                        contracts.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 mb-4">
+                            <div class="services_block">
+                                <div class="services_icon"
+                                    style="font-size: 2.5rem; color: #f59e0b; margin-bottom: 15px;">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="services_text">
+                                    <div class="py-2">
+                                        <h4>Pre-Departure Training & Orientation</h4>
+                                    </div>
+                                    <p>We prepare workers with essential training on workplace safety, culture, and job
+                                        expectations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== REDESIGNED ABOUT SECTION ===== -->
+    <style>
+        .about-redesigned {
+            position: relative;
+            padding: 100px 0 120px;
+            overflow: hidden;
+            background: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Decorative background elements */
+        .about-redesigned::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -80px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .about-redesigned::after {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -100px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(26, 42, 74, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .about-redesigned .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Image column */
+        .about-img-col {
+            position: relative;
+            min-height: 560px;
+        }
+
+        .about-img-main {
+            position: relative;
+            width: 85%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(26, 42, 74, 0.15);
+            z-index: 2;
+        }
+
+        .about-img-main img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .about-img-main:hover img {
+            transform: scale(1.04);
+        }
+
+        /* Floating secondary image */
+        .about-img-secondary {
+            position: absolute;
+            bottom: -30px;
+            right: -20px;
+            width: 65%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+            z-index: 3;
+            border: 5px solid #fff;
+        }
+
+        .about-img-secondary img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .about-img-secondary:hover img {
+            transform: scale(1.04);
+        }
+
+        /* Decorative dots pattern */
+        .about-dots-pattern {
+            position: absolute;
+            top: -20px;
+            left: -30px;
+            width: 100px;
+            height: 100px;
+            z-index: 1;
+            opacity: 0.35;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 8px;
+        }
+
+        .about-dots-pattern span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #f59e0b;
+        }
+
+        /* Experience badge */
+        .about-experience-badge {
+            position: absolute;
+            top: 40px;
+            right: 10px;
+            z-index: 5;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 35px rgba(26, 42, 74, 0.35);
+            animation: floatBadge 3s ease-in-out infinite;
+        }
+
+        .about-experience-badge .exp-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: #f59e0b;
+            line-height: 1;
+        }
+
+        .about-experience-badge .exp-text {
+            font-size: 10px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.85);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            text-align: center;
+            line-height: 1.2;
+            margin-top: 4px;
+        }
+
+        @keyframes floatBadge {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Content column */
+        .about-content-col {
+            display: flex;
+            align-items: center;
+        }
+
+        .about-content-inner {
+            padding-left: 30px;
+        }
+
+        /* Section label */
+        .about-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .about-label-line {
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            border-radius: 4px;
+        }
+
+        .about-label-text {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: #f59e0b;
+        }
+
+        /* Heading */
+        .about-heading {
+            font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+            font-weight: 600;
+            color: #0f172a;
+            line-height: 1.2;
+            margin-bottom: 22px;
+        }
+
+        .about-heading span {
+            color: #f59e0b;
+            display: block;
+        }
+
+        /* Description */
+        .about-description {
+            font-size: 15.5px;
+            color: #475569;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            font-family: 'Inter', sans-serif;
+            max-width: 520px;
+        }
+
+        /* Feature list */
+        .about-features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 36px;
+        }
+
+        .about-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .about-feature-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(245, 158, 11, 0.04));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .about-feature-icon i {
+            color: #f59e0b;
+            font-size: 16px;
+        }
+
+        .about-feature-text {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        /* CTA Button */
+        .about-cta-row {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .about-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+            color: #fff;
+            font-weight: 700;
+            font-size: 14.5px;
+            padding: 15px 32px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: all 0.35s ease;
+            box-shadow: 0 8px 24px rgba(26, 42, 74, 0.3);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .about-btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 36px rgba(26, 42, 74, 0.4);
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .about-btn-primary i {
+            transition: transform 0.3s;
+        }
+
+        .about-btn-primary:hover i {
+            transform: translateX(4px);
+        }
+
+        .about-phone-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .about-phone-link:hover {
+            color: #f59e0b;
+            text-decoration: none;
+        }
+
+        .about-phone-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(245, 158, 11, 0.05));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: phonePulse 2s ease-in-out infinite;
+        }
+
+        .about-phone-icon i {
+            color: #f59e0b;
+            font-size: 15px;
+        }
+
+        @keyframes phonePulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.25);
+            }
+
+            50% {
+                box-shadow: 0 0 0 10px rgba(245, 158, 11, 0);
+            }
+        }
+
+        .about-phone-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .about-phone-info small {
+            font-size: 11px;
+            color: #94a3b8;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .about-phone-info span {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        /* Stats row */
+        .about-stats-row {
+            display: flex;
+            gap: 0;
+            margin-top: 60px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+        }
+
+        .about-stat-card {
+            flex: 1;
+            padding: 28px 20px;
+            text-align: center;
+            background: #fff;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .about-stat-card:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 20%;
+            height: 60%;
+            width: 1px;
+            background: linear-gradient(180deg, transparent, #e2e8f0, transparent);
+        }
+
+        .about-stat-card:hover {
+            background: linear-gradient(135deg, #1a2a4a, #0d1f3c);
+        }
+
+        .about-stat-card:hover .stat-number,
+        .about-stat-card:hover .stat-label {
+            color: #fff;
+        }
+
+        .about-stat-card:hover .stat-number {
+            color: #f59e0b;
+        }
+
+        .stat-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(245, 158, 11, 0.04));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px;
+            transition: all 0.3s ease;
+        }
+
+        .about-stat-card:hover .stat-icon {
+            background: rgba(245, 158, 11, 0.2);
+        }
+
+        .stat-icon i {
+            font-size: 18px;
+            color: #f59e0b;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1;
+            margin-bottom: 6px;
+            transition: color 0.3s ease;
+        }
+
+        .stat-label {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            transition: color 0.3s ease;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            .about-redesigned {
+                padding: 70px 0 80px;
+            }
+
+            .about-img-col {
+                min-height: 420px;
+                margin-bottom: 60px;
+            }
+
+            .about-content-inner {
+                padding-left: 0;
+            }
+
+            .about-experience-badge {
+                width: 100px;
+                height: 100px;
+            }
+
+            .about-experience-badge .exp-number {
+                font-size: 28px;
+            }
+
+            .about-stats-row {
+                margin-top: 40px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .about-img-col {
+                min-height: 350px;
+            }
+
+            .about-img-main img {
+                height: 300px;
+            }
+
+            .about-img-secondary img {
+                height: 200px;
+            }
+
+            .about-stats-row {
+                flex-wrap: wrap;
+            }
+
+            .about-stat-card {
+                flex: 1 1 50%;
+            }
+
+            .about-stat-card:nth-child(2)::after {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .about-stat-card {
+                flex: 1 1 100%;
+            }
+
+            .about-stat-card::after {
+                display: none !important;
+            }
+
+            .about-experience-badge {
+                width: 90px;
+                height: 90px;
+                top: 20px;
+                right: 0;
+            }
+
+            .about-experience-badge .exp-number {
+                font-size: 24px;
+            }
+        }
+    </style>
+
+    <section class="about-redesigned" id="aboutSection">
+        <div class="container">
+            <div class="row">
+                <!-- Image Column -->
+                <div class="col-lg-6 col-12 order-lg-1 order-2">
+                    <div class="about-img-col">
+                        <!-- Dots pattern -->
+                        <div class="about-dots-pattern">
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+
+                        <!-- Main image -->
+                        <div class="about-img-main">
+                            <img src="image/about_main.jpg" alt="SKYLINE HR SOLUTION Professional Team">
+                        </div>
+
+                        <!-- Secondary floating image -->
+                        <div class="about-img-secondary">
+                            <img src="image/about_secondary.jpg" alt="Safe and Secure Recruitment Process">
+                        </div>
+
+                        <!-- Experience badge -->
+                        <div class="about-experience-badge">
+                            <span class="exp-number">20+</span>
+                            <span class="exp-text">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Column -->
+                <div class="col-lg-6 col-12 order-lg-2 order-1 about-content-col">
+                    <div class="about-content-inner">
+                        <!-- Label -->
+                        <div class="about-label">
+                            <span class="about-label-line"></span>
+                            <span class="about-label-text">About Us</span>
+                        </div>
+
+                        <!-- Heading -->
+                        <h2 class="about-heading">
+                            SKYLINE HR SOLUTION
+                            <span>Pvt. Ltd.</span>
+                        </h2>
+
+                        <!-- Description -->
+                        <p class="about-description">
+                            SKYLINE HR SOLUTION Pvt. Ltd. is a professional recruitment and foreign employment agency
+                            based in Samakhusi, Kathmandu, Nepal. We connect Nepali workers with trusted international
+                            employers, ensuring full safety, legality, and peace of mind.
+                        </p>
+
+                        <!-- Features list -->
+                        <div class="about-features-list">
+                            <div class="about-feature-item">
+                                <div class="about-feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <span class="about-feature-text">Government Licensed Recruitment Agency</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="about-feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <span class="about-feature-text">High-Trust Foreign Employment Placement</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="about-feature-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <span class="about-feature-text">Trusted International Partnerships</span>
+                            </div>
+                        </div>
+
+                        <!-- CTA row -->
+                        <div class="about-cta-row">
+                            <a href="https://skylinehrsolution.com/aboutUs" class="about-btn-primary">
+                                Read More <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="tel:+97715927470" class="about-phone-link">
+                                <div class="about-phone-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="about-phone-info">
+                                    <small>Call Anytime</small>
+                                    <span>01-5927470</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- ===== END REDESIGNED ABOUT SECTION ===== -->
+
+
+
+    <!-- ===== PREMIUM TESTIMONIAL SECTION ===== -->
+    <style>
+        .premium-testimonials {
+            position: relative;
+            padding: 120px 0;
+            background: linear-gradient(135deg, #0d1f3c 0%, #1a2a4a 100%);
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Animated background mesh */
+        .premium-testimonials::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 120%;
+            height: 140%;
+            background: radial-gradient(circle at 20% 30%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(245, 158, 11, 0.05) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .premium-testimonials .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Section Title for Testimonials */
+        .testimonial-header {
+            margin-bottom: 60px;
+        }
+
+        .testimonial-header .section_left h6 {
+            color: #f59e0b;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .testimonial-header .section_left h6::after {
+            content: '';
+            width: 50px;
+            height: 2px;
+            background: #f59e0b;
+        }
+
+        .testimonial-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+            color: #ffffff;
+            line-height: 1.2;
+        }
+
+        .testimonial-header h2 span {
+            color: #f59e0b;
+        }
+
+        /* Glassmorphism Testimonial Card */
+        .testimonial_wrapp {
+            padding: 20px 0;
+        }
+
+        .testimonial-card-premium {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 45px;
+            margin: 15px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            display: flex !important;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .testimonial-card-premium:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(245, 158, 11, 0.3);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Quote Icon */
+        .quote-icon-premium {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 60px;
+            color: rgba(245, 158, 11, 0.15);
+            line-height: 1;
+        }
+
+        /* Rating Stars */
+        .rating-stars-premium {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 5px;
+        }
+
+        .rating-stars-premium i {
+            color: #f59e0b;
+            font-size: 14px;
+        }
+
+        /* Testimonial content */
+        .testimonial-text-premium {
+            font-size: 18px;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            font-style: italic;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* User Info */
+        .user-info-premium {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .user-img-premium {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 3px solid #f59e0b;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .user-img-premium img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .user-details-premium h4 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+
+        .user-details-premium p {
+            font-size: 14px;
+            color: #f59e0b;
+            font-weight: 600;
+            margin-bottom: 0;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .user-location-premium {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Slick Nav Custom Styling */
+        .slick-dots li button:before {
+            color: #f59e0b !important;
+            font-size: 10px !important;
+            opacity: 0.25 !important;
+        }
+
+        .slick-dots li.slick-active button:before {
+            opacity: 1 !important;
+            color: #f59e0b !important;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 991px) {
+            .testimonial-header {
+                text-align: center;
+                margin-bottom: 40px;
+            }
+
+            .testimonial-header .section_left h6 {
+                justify-content: center;
+            }
+
+            .testimonial-card-premium {
+                padding: 30px;
+            }
+
+            .premium-testimonials {
+                padding: 80px 0;
+            }
+        }
+    </style>
+
+    <section class="premium-testimonials" id="testimonialSection">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Header Column -->
+                <div class="col-lg-5 col-12 order-lg-1 order-1">
+                    <div class="testimonial-header mb-lg-0 mb-5">
+                        <div class="section_left">
+                            <h6>REVIEWS</h6>
+                        </div>
+                        <h2 class="mt-3">A Few Words From Our <span>Clients & Employers</span></h2>
+                        <p class="mt-4 text-white-50">Discover why thousands of candidates and hundreds of global
+                            employers trust SKYLINE HR SOLUTION for world-class recruitment services.</p>
+                        <div class="d-flex align-items-center gap-4 mt-5">
+                            <div class="trust-badge d-flex flex-column">
+                                <span class="h3 font-weight-bold text-white mb-0">4.9/5</span>
+                                <div class="rating-stars-premium">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="text-white-50 small">Average Client Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Slider Column -->
+                <div class="col-lg-7 col-12 order-lg-2 order-2">
+                    <div class="testimonial_wrapp">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card-premium">
+                            <div class="quote-icon-premium"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating-stars-premium">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text-premium">
+                                "SKYLINE HR SOLUTION is a trusted agency with a clear focus on transparency,
+                                ethics, and candidate care. Highly reliable for overseas recruitment. Their professional
+                                approach is unmatched in the industry."
+                            </div>
+                            <div class="user-info-premium">
+                                <div class="user-img-premium">
+                                    <img src="image/chairman.jpg" alt="Resham Bahadur Gurung">
+                                </div>
+                                <div class="user-details-premium">
+                                    <h4>Resham Bahadur Gurung</h4>
+                                    <p>Chairman</p>
+                                    <span class="user-location-premium">Kathmandu, Nepal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-card-premium">
+                            <div class="quote-icon-premium"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating-stars-premium">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text-premium">
+                                "An experienced professional managing daily operations and ensuring smooth coordination
+                                between job seekers and international employers."
+                            </div>
+                            <div class="user-info-premium">
+                                <div class="user-img-premium">
+                                    <img src="https://images.unsplash.com/photo-1519085185750-74071727339a?auto=format&fit=crop&q=80&w=200&h=200"
+                                        alt="Govinda Shrestha">
+                                </div>
+                                <div class="user-details-premium">
+                                    <h4>Govinda Shrestha</h4>
+                                    <p>Managing Director</p>
+                                    <span class="user-location-premium">Kathmandu, Nepal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card-premium">
+                            <div class="quote-icon-premium"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating-stars-premium">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="testimonial-text-premium">
+                                "A dedicated communicator who supports clients, handles inquiries, and builds strong
+                                relationships with candidates and partners."
+                            </div>
+                            <div class="user-info-premium">
+                                <div class="user-img-premium">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200&h=200"
+                                        alt="Krishna Gurung">
+                                </div>
+                                <div class="user-details-premium">
+                                    <h4>Krishna Gurung</h4>
+                                    <p>Public Relations Officer (PRO)</p>
+                                    <span class="user-location-premium">Kathmandu, Nepal</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== END PREMIUM TESTIMONIAL SECTION ===== -->
+
+
+    <!-- ===== MODERN PREMIUM FOOTER ===== -->
+    <style>
+        .footer-premium {
+            background: #f8fafc;
+            /* Light Slate Gray */
+            color: #1e293b;
+            /* Slate 800 */
+            padding: 100px 0 0;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* Decorative background element */
+        .footer-premium::before {
+            content: '';
+            position: absolute;
+            top: -150px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .footer-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-logo-box h3 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #0f172a;
+            /* Slate 900 */
+        }
+
+        .footer-logo-box h3 span {
+            color: #f59e0b;
+        }
+
+        .footer-bio {
+            color: #475569;
+            /* Slate 600 */
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            max-width: 320px;
+        }
+
+        /* Social Icons */
+        .footer-social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-btn {
+            width: 42px;
+            height: 42px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e293b;
+            font-size: 18px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none !important;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .social-btn:hover {
+            background: #f59e0b;
+            color: #fff;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+            border-color: #f59e0b;
+        }
+
+        /* Footer Headlines */
+        .footer-headline {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 15px;
+            color: #0f172a;
+        }
+
+        .footer-headline::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: #f59e0b;
+        }
+
+        /* Footer Lists */
+        .footer-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-list li {
+            margin-bottom: 12px;
+        }
+
+        .footer-list a {
+            color: #475569;
+            text-decoration: none !important;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-list a:hover {
+            color: #f59e0b;
+            padding-left: 8px;
+        }
+
+        /* Contact Info */
+        .contact-info-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            min-width: 45px;
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #f59e0b;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .contact-info-item:hover .contact-icon {
+            background: #f59e0b;
+            color: #fff;
+            transform: scale(1.1);
+            border-color: #f59e0b;
+        }
+
+        .contact-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #64748b;
+            /* Slate 500 */
+            margin-bottom: 3px;
+        }
+
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+            color: #1e293b;
+            line-height: 1.4;
+        }
+
+        .contact-value a {
+            color: #1e293b;
+            text-decoration: none !important;
+        }
+
+        .contact-value a:hover {
+            color: #f59e0b;
+        }
+
+        /* Bottom Bar */
+        .footer-bottom {
+            margin-top: 80px;
+            padding: 25px 0;
+            border-top: 1px solid #e2e8f0;
+            background: #1e2b47;
+        }
+
+        .copyright-text {
+            color: #ffffff;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 25px;
+            justify-content: flex-end;
+        }
+
+        .footer-bottom-links a {
+            color: #64748b;
+            font-size: 14px;
+            text-decoration: none !important;
+            transition: color 0.3s ease;
+        }
+
+        .footer-bottom-links a:hover {
+            color: #f59e0b;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            .footer-premium {
+                padding-top: 70px;
+            }
+
+            .footer-bottom-links {
+                justify-content: center;
+                margin-top: 15px;
+            }
+
+            .copyright-text {
+                text-align: center;
+            }
+
+            .footer-col {
+                margin-bottom: 40px;
+            }
+        }
+    </style>
+
+    <footer class="footer-premium">
+        <div class="container footer-content">
+            <div class="row">
+                <!-- Col 1: About -->
+                <div class="col-lg-4 col-md-6 footer-col">
+                    <div class="footer-logo-box mb-4">
+                        <img src="image/logo.jpeg" class="img-fluid" alt="SKYLINE HR SOLUTION"
+                            style="max-height: 170px;">
+                    </div>
+
+                    <div class="footer-social-links">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h4 class="footer-headline">Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="https://skylinehrsolution.com">Home</a></li>
+                        <li><a href="https://skylinehrsolution.com/aboutUs">About Us</a></li>
+                        <li><a href="https://skylinehrsolution.com/services">Our Services</a></li>
+                        <li><a href="https://skylinehrsolution.com/currentVacancies">Current Vacancies</a></li>
+                        <li><a href="https://skylinehrsolution.com/contactUs">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Services -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h4 class="footer-headline">Our Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Overseas Recruitment</a></li>
+                        <li><a href="#">Executive Search</a></li>
+                        <li><a href="#">Skill Assessment</a></li>
+                        <li><a href="#">Visa Processing</a></li>
+                        <li><a href="#">Travel Management</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Us -->
+                <div class="col-lg-4 col-md-6 footer-col">
+                    <h4 class="footer-headline">Contact Details</h4>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-text">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Samakhusi, Kathmandu, Nepal</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-text">
+                            <span class="contact-label">Call Now</span>
+                            <span class="contact-value">
+                                <a href="tel:015927470">01-5927470</a>,
+                                <a href="tel:014978013">4978013</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <div class="contact-text">
+                            <span class="contact-label">Email Us</span>
+                            <span class="contact-value">
+                                <a href="mailto:skylinehrsolutionpvtltd@gmail.com">skylinehrsolutionpvtltd@gmail.com</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <p class="copyright-text">
+                            &copy; 2024 <strong>SKYLINE HR SOLUTION Pvt. Ltd.</strong>. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end  -->
+
+    <script src="https://growthprocessinternational.com/frontend/js/jquery-1.12.4.min.js"></script>
+    <script src="https://growthprocessinternational.com/frontend/js/jquery.magnific-popup.min.js"></script>
+    <script type="text/javascript" src="https://growthprocessinternational.com/frontend/js/popper.min.js"></script>
+    <script type="text/javascript" src="https://growthprocessinternational.com/frontend/js/bootstrap.min.js"></script>
+    <script src="https://growthprocessinternational.com/frontend/js/slick.js"></script>
+    <script src="https://growthprocessinternational.com/frontend/js/slick-animation.min.js"></script>
+
+    <script src="https://growthprocessinternational.com/frontend/js/font-awesom.js"></script>
+
+    <script src="https://growthprocessinternational.com/frontend/js/main.js"></script>
+
+
+</body>
+
+<script>
+    $(document).ready(function () {
+        // Process each map_content section individually
+        $('.map_content').each(function (index) {
+            // Get the specific elements for this section
+            const contentSection = $(this);
+            const truncatedElement = contentSection.find('.truncated');
+            const moreButton = contentSection.find('.btn-more');
+            const lessButton = contentSection.find('.btn-less');
+
+            // Store the original text in a data attribute
+            const originalText = truncatedElement.text();
+            truncatedElement.data('fullText', originalText);
+
+            // Create truncated version (100 characters)
+            const truncatedText = originalText.substring(0, 200) + "...";
+
+            // Set initial truncated text
+            truncatedElement.text(truncatedText);
+
+            // Show More button click for this specific section
+            moreButton.click(function (e) {
+                e.preventDefault();
+                truncatedElement.text(truncatedElement.data('fullText'));
+                moreButton.hide();
+                lessButton.show();
+            });
+
+            // Show Less button click for this specific section
+            lessButton.click(function (e) {
+                e.preventDefault();
+                truncatedElement.text(truncatedText);
+                lessButton.hide();
+                moreButton.show();
+            });
+        });
+    });
+</script>
+
+</html>
